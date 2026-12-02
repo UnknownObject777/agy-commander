@@ -1,0 +1,6 @@
+{
+  "name": "agy-commander",
+  "displayName": "AGY Commander",
+  "description": "Use Antigravity as the lead agent and delegate work to Claude Code or Codex.",
+  "version": "0.1.0"
+}
